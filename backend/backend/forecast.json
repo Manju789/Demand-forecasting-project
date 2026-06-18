@@ -1,0 +1,37 @@
+{
+  "periods": 6,
+  "last_period": "2026-06",
+  "forecast": [
+    {
+      "period": "2026-07",
+      "forecast": 246.68
+    },
+    {
+      "period": "2026-08",
+      "forecast": 253.55
+    },
+    {
+      "period": "2026-09",
+      "forecast": 260.61
+    },
+    {
+      "period": "2026-10",
+      "forecast": 267.86
+    },
+    {
+      "period": "2026-11",
+      "forecast": 275.32
+    },
+    {
+      "period": "2026-12",
+      "forecast": 282.98
+    }
+  ],
+  "forecast_total": 1587.0,
+  "forecast_accuracy": 98.32,
+  "growth_percentage": 17.67,
+  "current_inventory": 300,
+  "recommended_reorder": 1287,
+  "method": "recent_avg_growth",
+  "generated_at": "2026-06-18T21:48:40.535529Z"
+}
